@@ -1,0 +1,5 @@
+gen_ai_tools/
+.env
+.vscode
+__pycache__/
+*.py[cod]
